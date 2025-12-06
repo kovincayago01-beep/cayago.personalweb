@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Profile - [Your Full Name] (Dark Theme)</title>
+    <style>
+        /* Dark Theme Styling for Visual Appeal & Readability */
+        body {
+            font-family: 'Arial', sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            background-color: #121212; /* Very Dark Background */
+            color: #e0e0e0; /* Light Text for high contrast */
+        }
+        .container {
+            width: 80%;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        header {
+            background: #00796b; /* Dark Teal/Cyan for Primary Accent */
+            color: #ffffff;
+            padding: 10px 0;
+            text-align: center;
+        }
+        nav {
+            display: flex;
+            justify-content: center;
+            background: #212121; /* Slightly lighter than body background */
+            padding: 10px 0;
+        }
+        nav a {
+            color: #bbdefb; /* Light blue for navigation links */
+            padding: 8px 15px;
+            text-decoration: none;
+            text-transform: uppercase;
+            font-size: 14px;
+        }
+        nav a:hover {
+            background: #333333;
+        }
+        .slide-section {
+            padding: 40px 0;
+            margin-bottom: 20px;
+            background: #1e1e1e; /* Card background */
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.5); /* Stronger shadow for depth */
+        }
+        .slide-section h2 {
+            text-align: center;
+            color: #00bcd4; /* Bright Cyan for Section Headings */
+            margin-bottom: 20px;
+            border-bottom: 2px solid #00bcd4;
+            padding-bottom: 10px;
+            display: inline-block;
+            width: 100%;
+        }
+        .content-box {
+            padding: 0 30px;
+        }
+        /* Specific element styling */
+        .profile-photo {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin: 0 auto 15px auto;
+            display: block;
+            border: 4px solid #00bcd4;
+        }
+        .achievement-list {
+            list-style-type: none;
+            padding: 0;
+        }
+        .achievement-list li:before {
+            content: "⭐"; /* Star icon for achievements */
+            margin-right: 10px;
+        }
+        .family-member, .friend-co-worker {
+            display: inline-block;
+            text-align: center;
+            margin: 15px;
+            width: 200px;
+        }
+        .family-member img, .friend-co-worker img {
+            width: 100px;
+            height: 100px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+        .hobby-item {
+            display: inline-block;
+            text-align: center;
+            margin: 15px;
+            width: 150px;
+        }
+        .hobby-item .icon {
+            font-size: 40px;
+            margin-bottom: 10px;
+            color: #8bc34a; /* Light Green for activities */
+        }
+        .social-icons a {
+            margin: 0 10px;
+            font-size: 30px;
+            text-decoration: none;
+            color: #ffffff; /* White icons */
+        }
+        a {
+             color: #64b5f6; /* Lighter blue for general links */
+        }
+        hr {
+            border-color: #333333;
+        }
+        /* Clearing floats */
+        .clearfix::after {
+            content: "";
+            clear: both;
+            display: table;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>My Personal Website</h1>
+    </header>
+
+    <nav>
+        <a href="#slide1">Profile</a>
+        <a href="#slide2">Details</a>
+        <a href="#slide3">Family</a>
+        <a href="#slide4">Friends/Work</a>
+        <a href="#slide5">Hobbies</a>
+        <a href="#slide6">Contact</a>
+    </nav>
+
+    <div class="container">
+
+        <section id="slide1" class="slide-section">
+            <h2 aria-label="Slide 1">👤 Student Profile</h2>
+            <div class="content-box">
+                <img src="c:\cc102 programing\pic.jpg.jfif" alt="c:\cc102 programing\pic.jpg.jfif" class="profile-photo">
+                <h3 style="text-align: center;">CAYAGO KOVIN O.</h3>
+                <p style="text-align: center; font-size: 1.1em;">
+                    Age: 19 | 1ST YEAR COLLEGE | School: KLL
+                </p>
+                <hr>
+                <p style="text-align: center;">
+                   Hi! I’m a first year BS Computer Science student who’s always curious about how things work especially anything related to technology. I love solving problems, building small projects, and finding creative ways to improve my skills. I’m still learning every day, but I’m excited about the journey and the opportunities ahead. My goal is to grow not just as a student, but as someone who can make a positive impact on the people around me.
+                </p>
+            </div>
+        </section>
+
+
+        <section id="slide2" class="slide-section">
+            <h2 aria-label="Slide 2">📚 Detailed Information</h2>
+            <div class="content-box clearfix">
+                <div style="float: left; width: 45%;">
+                    <h3>Personal & Academic Background</h3>
+                    <ul>
+                        <li>Birthday: September 01, 2006</li>
+                        <li>Location: SanJose/Batangas</li>
+                        <li>Academic Focus: HUMSS/Humanities</li>
+                        <li>Favorite Subjects: Mathematics, Computer Science</li>
+                    </ul>
+                </div>
+                <div style="float: right; width: 45%;">
+                    <h3>Key Achievements & Awards</h3>
+                    <ul class="achievement-list">
+                        <li>Honor Student</li>
+                        <li>Best In Work Immersion</li>
+                        
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+
+        <section id="slide3" class="slide-section">
+            <h2 aria-label="Slide 3">👨‍👩‍👧‍👦 Family Members</h2>
+            <div class="content-box" style="text-align: center;">
+                <p>I am grateful for my supportive family. Here are the people who motivate me every day.</p>
+                <div class="family-member">
+                    <img src="
+
+[Image of a generic adult woman smiling]
+" alt="Photo of Mom">
+                    <h4>Mom</h4>
+                    <p>My biggest inspiration and supporter.</p>
+                </div>
+                <div class="family-member">
+                    <img src="
+
+[Image of a generic adult man smiling]
+" alt="Photo of Dad">
+                    <h4>Dad</h4>
+                    <p>He taught me the value of hard work.</p>
+                </div>
+                <div class="family-member">
+                    
+
+[Image of a young person smiling]
+
+                    <h4>Sibling's</h4>
+                    <p>My partner in all things fun.</p>
+                </div>
+            </div>
+        </section>
+
+
+        <section id="slide4" class="slide-section">
+            <h2 aria-label="Slide 4">🤝 Friends and Colleagues</h2>
+            <div class="content-box" style="text-align: center;">
+                <p>These are the people who make life and work enjoyable.</p>
+
+                <div class="friend-co-worker">
+                    <img src="c:\cc102 programing\pic6.jpg.jfif" alt="c:\cc102 programing\pic6.jpg.jfif">
+                    <h4>Friends</h4>
+                    <p>We met in our 9th-grade English class and share a love for video games.</p>
+                </div>
+
+                <div class="friend-co-worker">
+                    
+
+                    <img src="c:\cc102 programing\pic4.jpg.jfif" alt="c:\cc102 programing\pic4.jpg.jfif">
+
+                    <h4>Friends</h4>
+                    <p>We met in first day of school</p>
+                </div>
+            </div>
+        </section>
+
+
+        <section id="slide5" class="slide-section">
+            <h2 aria-label="Slide 5">🎨 Hobbies & Activities</h2>
+            <div class="content-box" style="text-align: center;">
+
+                <div class="hobby-item">
+                    <span class="icon">🎮</span> <h4>Video Gaming</h4>
+                    <p>Competitive multiplayer games, focusing on strategy and teamwork.</p>
+                </div>
+
+                <div class="hobby-item">
+                    <span class="icon">💻</span> <h4>COADING</h4>
+                    <p>I Love To Learn More About Coading</p>
+                </div>
+
+                <div class="hobby-item">
+                    <span class="icon">🏀</span> <h4>Basketball</h4>
+                    <p>Playing Basketball When I Have Free Time</p>
+                
+
+                </div>
+            </div>
+        </section>
+
+
+        <section id="slide6" class="slide-section">
+            <h2 aria-label="Slide 6">📧 Contact Me</h2>
+            <div class="content-box" style="text-align: center;">
+                <h3>Get in Touch!</h3>
+                <p>
+                    Email: <a href="mailto:your.email@example.com">kovincayago01@gmail.com</a>
+                </p>
+                <p>
+                    Phone (Optional): [Optional Phone Number]
+                </p>
+
+                <div class="social-icons" style="margin-top: 20px;">
+                    <a href="https://www.facebook.com/kovssss" target="_blank" title="Facebook">📘</a>
+                    <a href="[Your Instagram URL]" target="_blank" title="Instagram">📸</a>
+                </div>
+                <p style="font-size: 0.9em; margin-top: 20px; color: #999;">
+                    *Please ensure all links are accurate and up-to-date.*
+                </p>
+            </div>
+        </section>
+
+    </div>
+
+</body>
+</html>
